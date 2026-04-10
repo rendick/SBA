@@ -8,5 +8,5 @@ class TestGeometry(unittest.TestCase):
     def test_square(self):
         # Verification: If side=4, area must be 16
         self.assertEqual(square_area(4), 16)
-if name == "__main__":
+if __name__ == "__main__":
     unittest.main()
